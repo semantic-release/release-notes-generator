@@ -21,8 +21,8 @@ jobs:
     strategy:
       matrix:
         node-version:
-          - 20.8.1
-          - 22.0.0
+          - 26.13.0
+          - 26
         os:
           - ubuntu-latest
     runs-on: "${{ matrix.os }}"
