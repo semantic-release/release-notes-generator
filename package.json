@@ -119,5 +119,5 @@
       "github>semantic-release/.github:renovate-config"
     ]
   },
-  "packageManager": "npm@11.18.0"
+  "packageManager": "npm@11.21.3"
 }
