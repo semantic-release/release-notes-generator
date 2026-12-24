@@ -34,7 +34,7 @@
     "semantic-release": "25.0.9",
     "sinon": "22.0.0",
     "tempy": "3.2.0",
-    "testdouble": "3.20.2"
+    "testdouble": "4.1.0"
   },
   "engines": {
     "node": ">=26.13"
